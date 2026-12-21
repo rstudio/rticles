@@ -89,3 +89,14 @@ test_that("include-after is in all templates", {
     expect_contains(f, "for(include-after)", fixed = TRUE)
   }
 })
+
+test_that("the JOSS citeproc template does not load biblatex", {
+  skip_if_not(rmarkdown::pandoc_available("3.1.8"))
+  tex <- template_pandoc(
+    list(`csl-refs` = TRUE, pandoc318 = TRUE),
+    find_resource("joss"),
+    withr::local_tempfile(fileext = ".tex")
+  )
+  expect_contains(tex, "\\NewDocumentCommand\\citeproc{mm}", fixed = TRUE)
+  expect_false(any(grepl("{biblatex}", xfun::read_utf8(tex), fixed = TRUE)))
+})
