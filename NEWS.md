@@ -38,6 +38,8 @@ supported by the `copernicus.cls`, and fix an issue where the section headers we
 
 ## MINOR CHANGES
 
+- Fix linked citations in `joss_article()` by loading BibLaTeX only when Pandoc selects it (#590).
+
 - Fix `agu_article()` table rendering with recent LaTeX distributions by using the text-mode table centering helper when available (#606).
 
 - Fix `biometrics_article()` rendering with LaTeX 2026 by preserving the LaTeX kernel's matching `\endtabular` implementation.
