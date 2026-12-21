@@ -42,6 +42,8 @@ supported by the `copernicus.cls`, and fix an issue where the section headers we
 
 - Fix `biometrics_article()` rendering with LaTeX 2026 by preserving the LaTeX kernel's matching `\endtabular` implementation.
 
+- Default the Copernicus article template to English when a draft omits `language`, so section headings render with older Copernicus class files (#598).
+
 - Update `jss_article()` template to align with new JSS example from `jss.cls` v3.6 (2026-04-28):
   - `\documentclass` now defaults to `[article]` class option when none is specified in YAML.
   - Removed `\usepackage[utf8]{inputenc}` (handled by modern LaTeX and `jss.cls`).
