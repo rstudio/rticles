@@ -19,7 +19,7 @@ author:
     affiliation: |
       | Universitat Autònoma 
       | de Barcelona
-    # use a different affiliation in adress field (differently formated here)
+    # use a different affiliation in address field (differently formatted here)
     affiliation2: Universitat Autònoma de Barcelona
 title:
   formatted: "A Capitalized Title: Something about a Topic"
@@ -202,7 +202,7 @@ We list the most common mistakes when submitting manuscripts to the journal and 
 - Did you upload a pdf of your manuscript for review? (no Word, no .tex, ...)
 - Did you use the style of AJS?  
 - Are your graphics produced in pdf format? 
-- Is your title captialized?
+- Is your title capitalized?
 - Are the titles of your cited papers in your references capitalized?
 - Are your section and subsection headers non-capitalized form?
 - Are your tables produced with \LaTeX ? (no screenshots)

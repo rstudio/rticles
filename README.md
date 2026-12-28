@@ -68,7 +68,7 @@ rmarkdown::draft(
 )
 ```
 
-This will create a folder containing a Rmd file using the corresponding
+This will create a folder containing an Rmd file using the corresponding
 output format and all the assets required by this format.
 
 ## Templates
@@ -77,7 +77,7 @@ Currently included templates and their contributors are the following:
 
 | Journal | Contributors | Pull request | Output format |
 |----|----|----|----|
-| [ACM: Association for Computings Machinery](https://www.acm.org/publications/about-publications) | [@ramnathv](https://github.com/ramnathv) | [\#8](https://github.com/rstudio/rticles/pull/8) | `acm_article()` |
+| [ACM: Association for Computing Machinery](https://www.acm.org/publications/about-publications) | [@ramnathv](https://github.com/ramnathv) | [\#8](https://github.com/rstudio/rticles/pull/8) | `acm_article()` |
 | ACS `https://pubs.acs.org` | [@yufree](https://github.com/yufree) | [\#15](https://github.com/rstudio/rticles/pull/15) | `acs_article()` |
 | [AEA: American Economic Association](https://www.aeaweb.org/journals/templates) | [@sboysel](https://github.com/sboysel) | [\#86](https://github.com/rstudio/rticles/pull/86) | `aea_articles()` |
 | AGU `https://agupubs.onlinelibrary.wiley.com/` | [@eliocamp](https://github.com/eliocamp) | [\#199](https://github.com/rstudio/rticles/pull/199) | `agu_article()` |
@@ -96,7 +96,7 @@ Currently included templates and their contributors are the following:
 | [IEEE Transaction](https://www.ieee.org/publications_standards/publications/authors/author_templates.html) | [@Emaasit](https://github.com/Emaasit), [@espinielli](https://github.com/espinielli), [@nathanweeks](https://github.com/nathanweeks), [@DunLug](https://github.com/DunLug) | [\#97](https://github.com/rstudio/rticles/pull/97), [\#169](https://github.com/rstudio/rticles/pull/169), [\#227](https://github.com/rstudio/rticles/pull/227), [\#263](https://github.com/rstudio/rticles/pull/263), [\#264](https://github.com/rstudio/rticles/pull/264), [\#265](https://github.com/rstudio/rticles/pull/265) | `ieee_article()` |
 | [IMS: Institute of Mathematical Statistics](https://imstat.org/) [AoAS: Annals of Applied Statistics](https://imstat.org/journals-and-publications/annals-of-applied-statistics/) | [@auzaheta](https://github.com/auzaheta) | [\#372](https://github.com/rstudio/rticles/pull/372) | `ims_article()` |
 | [INFORMS: Institute for Operations Research and the Management Sciences](https://www.informs.org/) | [@robjhyndman](https://github.com/robjhyndman) | [\#460](https://github.com/rstudio/rticles/pull/460) | `informs_article()` |
-| [ISBA: International Society for Bayesian Analysis](https://bayesian.org/) | [@dmi3nko](https://github.com/dmi3kno) | [\#461](https://github.com/rstudio/rticles/pull/461) | `isba_article()` |
+| [ISBA: International Society for Bayesian Analysis](https://bayesian.org/) | [@dmi3kno](https://github.com/dmi3kno) | [\#461](https://github.com/rstudio/rticles/pull/461) | `isba_article()` |
 | IOP: Institute of Physics (`https://iopscience.iop.org`) | [@robjhyndman](https://github.com/robjhyndman) | [\#462](https://github.com/rstudio/rticles/pull/462) | `iop_article()` |
 | [JASA: Journal of the Acoustical Society of America](https://pubs.aip.org/asa/jasa) | [@stefanocoretta](https://github.com/stefanocoretta) | [\#364](https://github.com/rstudio/rticles/pull/364) | `jasa_article()` |
 | [Journal of Educational Data Mining](https://jedm.educationaldatamining.org/index.php/JEDM/about/submissions) journal submissions | [@jooyoungseo](https://github.com/jooyoungseo) | [\#251](https://github.com/rstudio/rticles/pull/251) | `jedm_article()` |
@@ -114,7 +114,7 @@ Currently included templates and their contributors are the following:
 | [RSS: Royal Statistical Society](https://rss.org.uk/) | [@carlganz](https://github.com/carlganz) | [\#110](https://github.com/rstudio/rticles/pull/110) | `rss_article()` |
 | [Sage](https://uk.sagepub.com/en-gb/eur/manuscript-submission-guidelines) | [@oguzhanogreden](https://github.com/oguzhanogreden) | [\#181](https://github.com/rstudio/rticles/pull/181) | `sage_article()` |
 | [Springer](https://www.springernature.com/gp/authors/campaigns/latex-author-support) | [@strakaps](https://github.com/strakaps) | [\#164](https://github.com/rstudio/rticles/pull/164) | `springer_article()` |
-| [Springer Lecture Notes in Computer Science (LCNS)](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines) | [@eliocamp](https://github.com/eliocamp/) | [\#445](https://github.com/rstudio/rticles/issues/445) | `lncs_article()` |
+| [Springer Lecture Notes in Computer Science (LNCS)](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines) | [@eliocamp](https://github.com/eliocamp/) | [\#445](https://github.com/rstudio/rticles/issues/445) | `lncs_article()` |
 | SIM: Statistics in Medicine `https://onlinelibrary.wiley.com/journal/10970258)` | [@ellessenne](https://github.com/ellessenne) | [\#231](https://github.com/rstudio/rticles/pull/231) | `sim_article()` |
 | Taylor & Francis (`https://www.tandfonline.com/`) | [@dleutnant](https://github.com/dleutnant) | [\#218](https://github.com/rstudio/rticles/pull/218) | `tf_article()` |
 | [The R Journal](https://journal.r-project.org/) |  |  | Use [rjtools](https://rjournal.github.io/rjtools/) package now. `rjournal_article()` is deprecated. |
@@ -210,7 +210,7 @@ iterate until it is merged.
 The best way to get started is to look at the previous examples of
 submitted PR. You’ll find links to them in the table [above](#overview).
 
-All the `rticles` format are build similarly by providing a new pandoc
+All the `rticles` formats are built similarly by providing a new pandoc
 tex template to replace the default one. You’ll learn more about pandoc
 templates in these places:
 

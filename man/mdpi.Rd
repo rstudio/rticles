@@ -45,7 +45,7 @@ Possible arguments for the YAML header are:
 \item \code{title} title of the manuscript
 \item \code{author} list of authors, containing \code{name}, \code{affil}, and \code{orcid} (optional)
 \item \code{affiliation} list containing \code{num}, \code{address}, and \code{email} for defining \code{author} affiliations
-\item \code{authorcitation} string with last name and first intial of authors as expected to be shown in a reference
+\item \code{authorcitation} string with last name and first initial of authors as expected to be shown in a reference
 \item \code{firstnote} can include \code{firstnote} through \code{eightnote} that correspond to footnote marks in \code{affil}
 \item \code{correspondence} contact information of the corresponding author
 \item \code{journal} short name (case sensitive) of the journal (see list in template or with \code{mdpi_journals()}).
@@ -53,7 +53,7 @@ Possible arguments for the YAML header are:
 \item \code{status} usually "submit"
 \item \code{simplesummary} optional, may depend on specific journal
 \item \code{abstract} abstract, limited to 200 words
-\item \code{keywords} 3 to 10 keywords seperated with a semicolon
+\item \code{keywords} 3 to 10 keywords separated with a semicolon
 \item \code{acknowledgement} acknowledgement backmatter (optional)
 \item \code{authorcontributions} report authorship contributions (optional)
 \item \code{funding} research funding statement

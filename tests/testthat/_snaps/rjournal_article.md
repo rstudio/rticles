@@ -6,5 +6,5 @@
       Error:
       ! `rjournal_article()` was deprecated in rticles 0.25 and is now defunct.
       i Please use `rjtools::rjournal_pdf_article()` instead.
-      i See official recommandation at https://rjournal.github.io/submissions.html
+      i See official recommendation at https://rjournal.github.io/submissions.html
 
