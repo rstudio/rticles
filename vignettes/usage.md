@@ -13,4 +13,4 @@ rmarkdown::draft(
 )
 ```
    
-   This will create a folder containing a Rmd file using the corresponding output format and all the assets required by this format. 
+   This will create a folder containing an Rmd file using the corresponding output format and all the assets required by this format. 

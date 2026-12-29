@@ -35,7 +35,7 @@ keywords:
 bibliography: lncs-test.bib
 # Use csl when using default citation_package for Pandoc citeproc
 csl: https://www.zotero.org/styles/springer-lecture-notes-in-computer-science
-# citations with arabic numbers is prefered when using natbib
+# citations with arabic numbers is preferred when using natbib
 natbiboptions: numbers
 
 output: 

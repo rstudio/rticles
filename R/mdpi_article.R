@@ -7,7 +7,7 @@
 #' * `title` title of the manuscript
 #' * `author` list of authors, containing `name`, `affil`, and `orcid` (optional)
 #' * `affiliation` list containing `num`, `address`, and `email` for defining `author` affiliations
-#' * `authorcitation` string with last name and first intial of authors as expected to be shown in a reference
+#' * `authorcitation` string with last name and first initial of authors as expected to be shown in a reference
 #' * `firstnote` can include `firstnote` through `eightnote` that correspond to footnote marks in `affil`
 #' * `correspondence` contact information of the corresponding author
 #' * `journal` short name (case sensitive) of the journal (see list in template or with `mdpi_journals()`).
@@ -15,7 +15,7 @@
 #' * `status` usually "submit"
 #' * `simplesummary` optional, may depend on specific journal
 #' * `abstract` abstract, limited to 200 words
-#' * `keywords` 3 to 10 keywords seperated with a semicolon
+#' * `keywords` 3 to 10 keywords separated with a semicolon
 #' * `acknowledgement` acknowledgement backmatter (optional)
 #' * `authorcontributions` report authorship contributions (optional)
 #' * `funding` research funding statement
@@ -77,7 +77,7 @@ mdpi_article <- function(..., keep_tex = TRUE, latex_engine = "pdflatex", pandoc
                             files_dir,
                             output_dir) {
     args <- c(
-      # run the base prepocessor of the format
+      # run the base preprocessor of the format
       if (is.function(base_pre_processor)) {
         base_pre_processor(
           metadata, input_file, runtime, knit_meta, files_dir, output_dir

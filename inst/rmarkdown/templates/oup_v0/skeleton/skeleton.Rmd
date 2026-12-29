@@ -80,7 +80,7 @@ knitr::opts_chunk$set(
 
 # Introduction
 
-This template is based on the generic OUP template available [here](https://academic.oup.com/icesjms/pages/General_Instructions). The original OUP sample tex document, providing more details on prefered formatting for LaTeX documents, is included with the template in the file `ouparticle_sample.tex`.
+This template is based on the generic OUP template available [here](https://academic.oup.com/icesjms/pages/General_Instructions). The original OUP sample tex document, providing more details on preferred formatting for LaTeX documents, is included with the template in the file `ouparticle_sample.tex`.
 
 **OUP template version**
 

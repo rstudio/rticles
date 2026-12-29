@@ -40,7 +40,7 @@ Format for creating submissions to American Meteorological Society journals.
 This was adapted from
 \url{https://www.ametsoc.org/index.cfm/ams/publications/author-information/latex-author-info/}.
 
-The template require some default knitr option to be change:
+The template requires some default knitr options to be changed:
 \itemize{
 \item \code{echo = FALSE} as no R code should be shown
 \item \code{fig.path = ""} as all directory paths need to be removed from figure names

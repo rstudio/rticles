@@ -60,7 +60,7 @@ The template will automatically create a title page with the authors in the
 listed order.  Near the bottom of the title page, TRB requires a count of the manuscript's
 words and tables. The YAML header information contains a `wordcount` key where
 this can be encoded. The number of tables is counted automatically on build; 
-a default 250 words per table can be overriden with the `wordspertable` YAML
+a default 250 words per table can be overridden with the `wordspertable` YAML
 key.
 
 The LaTeX template available from <https://github.com/chiehrosswang/TRB_LaTeX_tex>

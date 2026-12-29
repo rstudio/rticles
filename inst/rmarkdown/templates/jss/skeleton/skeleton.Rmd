@@ -23,7 +23,7 @@ author:
     affiliation: |
       | Universitat Autònoma 
       | de Barcelona
-    # use a different affiliation in adress field (differently formated here)
+    # use a different affiliation in address field (differently formatted here)
     affiliation2: Universitat Autònoma de Barcelona
 title:
   formatted: "A Capitalized Title: Something about a Package \\pkg{foo}"

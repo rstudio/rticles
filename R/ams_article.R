@@ -11,7 +11,7 @@
 #' @details This was adapted from
 #' <https://www.ametsoc.org/index.cfm/ams/publications/author-information/latex-author-info/>.
 #'
-#' The template require some default knitr option to be change:
+#' The template requires some default knitr options to be changed:
 #'
 #' * `echo = FALSE` as no R code should be shown
 #' * `fig.path = ""` as all directory paths need to be removed from figure names

@@ -28,7 +28,7 @@ abstract: |
   It should be a single paragraph not more than 250 words (200 words for Letters).
   No references should appear in the abstract.
 keywords: ["keyword1", "keyword2", "keyword3"]
-# When pandoc citeproc is prefered
+# When pandoc citeproc is preferred
 # csl: mnras.csl
 bibliography: references.bib
 output: 
